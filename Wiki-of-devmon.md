@@ -12,9 +12,8 @@ Now, that you have been warned: it is a pleasure to share it with you !
 - I will try to integrate your work as much a possible
 
 Guide line: 
-- Openness: developpement should not reduce features
-- Kindness : I try to be kind, please do the same! Be constructive and give facts. Forgive a lot as this is difficult to have the Big Picture and to explain every choice.
-
+- Openness: Developpement should not reduce features and try to enlarge possibilities...(easier to say that to do!)
+- Kindness : I try to be kind, please do the same! Be constructive and give facts. Forgive a lot, as this is difficult to have the Big Picture and to explain every choice, but dont be afraid to tell me what you think, I will do the same and then it is done: I know what you think, you know what I think,  I am not resentful and I prefer animated discussion than other....so do not heasitate
 
 Best practice:
 
