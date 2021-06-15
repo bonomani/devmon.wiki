@@ -12,13 +12,16 @@ Now, that you have been warned: it is a pleasure to share it with you !
 - I will try to integrate your work as much a possible
 
 Guide line: 
-- Openness 
--  
-, even I dont know,follow my onw needs, but try to 
-- I am no a developper...
+- Openness: developpement should not reduce features
+- Kindness : I try to be kind, please do the same! Be constructive and give facts. Forgive a lot as this is difficult to have the Big Picture and to explain every choice.
 
 
 Best practice:
 
 1. Use modern default:
-2. 3 char indentation, no tab
+  - use strict;
+  - use warning;
+  - use utf8; 
+  - ?
+2.  Indentation: 3 chars , no tab
+3. ?
