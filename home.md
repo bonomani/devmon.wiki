@@ -7,7 +7,7 @@ This Devmon version is not the Devmon version linked by Xymon, nor approved by a
 Now, that you have been warned: it is a pleasure to share it with you !
 - Do not heasite to contact me through github issues
 - I will do my best to help you if you needed it
-- If you have an idea or if you want to developp something, please do it, and post it on issue also!
+- If you have an idea or if you want to developp something, please do it and/or post it on github issue 
 - I will try to integrate your work as much a possible
 
 Guide line: 
