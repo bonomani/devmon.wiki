@@ -16,6 +16,10 @@ Code of conduct:
 Guide line: 
 - Openness: Developpement should not reduce features and try to enlarge possibilities...(easier to say that to do!)
 
+Roadmap: 
+- I will developp the "enhancement" label in issue
+- 
+
 Best practice:
 
 1. Use modern default:
