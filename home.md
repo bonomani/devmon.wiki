@@ -36,5 +36,7 @@ Best practice:
     - always lower case
     - as short as possible to describe the role of the var: sample my $desc = "devmon is cool";  
     - with or without "s" at the end: 
-     - scalar($) and hash without "s"
-     - array with an "s"
+      - scalar($) and hash without "s"
+      - array with an "s"
+    - Avoid ambiguous name
+      - 
