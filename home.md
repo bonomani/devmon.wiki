@@ -19,12 +19,16 @@ Guide line:
 Best practice:
 
 1. Use modern default:
+
   - use strict;
   - use warning;
   - use utf8; 
   - ?
+
 2.  Indentation: 3 chars , no tab
+
 3.  Variable name:
+
   - always lower case
   - as short as possible to describe the role of the var: sample my $desc = "devmon is cool";  
   - with or without "s" at the end: 
