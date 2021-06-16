@@ -38,7 +38,7 @@ Best practice:
     - with or without "s" at the end: 
       - scalar($) and hash without "s"
       - array with an "s"
-    - Avoid ambiguous name
+    - Avoid ambiguous names
       - last (final or previous)
       - set (adjust or collection)
       - left (direction or what remains)
