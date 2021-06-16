@@ -48,3 +48,6 @@ Best practice:
       - second (time or position)
       - close (nearby or shut)
       - use (active_usage or category of function)
+      - term (terminal or termination)
+      - temp (temperature or temporary)
+      - val (value or valid)
