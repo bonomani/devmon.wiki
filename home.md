@@ -17,8 +17,8 @@ Guide line:
 - Openness: Developpement should not reduce features and try to enlarge possibilities...(easier to say that to do!)
 
 Roadmap: 
-- I will developp the "enhancement" label in issue
-- 
+- The issues label as "enhancement" have chance to be developped
+- If you would like a feature to be developped, create an issus or simply add a comment in an existing one (Like "I would like this feature too!") 
 
 Best practice:
 
