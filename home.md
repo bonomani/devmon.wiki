@@ -18,7 +18,7 @@ Guide line:
 
 Roadmap: 
 - The issues label as "enhancement" have chance to be developped
-- If you would like a feature to be developped, create an issus or simply add a comment in an existing one (Like "I would like this feature too!") 
+- If you would like a feature to be developped, create an issue or simply add a comment in an existing one (Like "I would like this feature too!") 
 
 Best practice:
 
