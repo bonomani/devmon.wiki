@@ -39,4 +39,12 @@ Best practice:
       - scalar($) and hash without "s"
       - array with an "s"
     - Avoid ambiguous name
-      - 
+      - last (final or previous)
+      - set (adjust or collection)
+      - left (direction or what remains)
+      - right (direction, correct or entitlement)
+      - no (negative or number)
+      - record (verb or noun)
+      - second (time or position)
+      - close (nearby or shut)
+      - use (active_usage or category of function)
