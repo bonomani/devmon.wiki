@@ -52,7 +52,7 @@ Best practice:
       - temp (temperature or temporary)
       - val (value or valid)
     - Avoid too short name that that dont give a real benefit: prefer good readability
-       - prop(erty), val(ue), str(ing), num(ber), idx(index)
+       - prop(erty), val(ue), str(ing), num(ber), idx(index), but use it as postfix
        - i, j, k, x, y, z
      - Do not use
        - list
