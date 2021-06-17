@@ -33,7 +33,7 @@ Best practice:
     - no tab
 
 3.  Variable name:
-    - always lower case
+    - always CamleCase and variation: use underscore
     - as short as possible to describe the role of the var: sample my $desc = "devmon is cool";  
     - with or without "s" at the end: 
       - scalar($) and hash(%) without "s"
@@ -51,3 +51,16 @@ Best practice:
       - term (terminal or termination)
       - temp (temperature or temporary)
       - val (value or valid)
+    - Avoid too short name that that dont give a real benefit: prefer good readability
+       - prop(erty), val(ue), str(ing), num(ber), idx(index)
+       - i, j, k, x, y, z
+     - Do not use
+       - list
+       - set 
+     - Quantity:
+       - Linear Structure: Array, hash, list ->{variable}_len
+       - Non-Linear Structure: Tree set: -> {variable}_cnt
+     - Prefix
+       - format: as_number, as_string, 
+       - bollean: is_number
+
