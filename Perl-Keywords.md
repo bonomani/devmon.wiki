@@ -1,6 +1,6 @@
 ### # Copy-paste lists
 
-{
+
 
      no warnings 'qw';
 
