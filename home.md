@@ -1,20 +1,21 @@
 This Devmon version is not the Devmon version linked by Xymon, nor approved by anyone involved in previous developpement of Devmon. But I like Devmon and Xymon so much that I decided to improve it, but be warned:
 - I am not a developper...and english is not my natural language...
 - I develop mainly things I can use and only if I can test them
-- I can introduce breaking change without notice (mainly because I am a poor developper that can introduce bugs), but I do my best !
+- I can introduce breaking changes without notice (mainly because I am a poor developper that can introduce bugs), but I do my best to avoid them!
 - Use it at your own risks !
 
 Now, that you have been warned: it is a pleasure to share it with you !
-- Do not heasite to contact me through github issues
+- Do not hesitate to contact me through github issues
 - I will do my best to help you if you needed it
-- If you have an idea or if you want to developp something, please do it and/or post it on github issue 
-- I will try to integrate your work as much a possible
+- If you have an idea or if you want to developp something, please do it and/or post it on github issue (no restriction, you can also improve this wiki)
+- I will try to integrate your work as much a possible.
 
 Code of conduct: 
 - Kindness : I try to be kind, please do the same! Be constructive and give facts. Forgive a lot, as this is difficult to have the Big Picture and to explain every choice, but dont be afraid to tell me what you think, I will do the same and then it is done: I know what you think, you know what I think,  I am not resentful and I prefer animated discussion than other....so do not hesitate to tell me your mind
 
-Guide line: 
+Guide lines: 
 - Openness: Developpement should not reduce features and try to enlarge possibilities...(easier to say that to do!)
+
 
 Roadmap: 
 - The issues label as "enhancement" have chance to be developped
@@ -30,11 +31,12 @@ Best practice:
 
 2.  Indentation: 
     - 3 chars
-    - no tab
+    - no tabs
 
-3.  Variable name:
-    - always CamleCase and variation: use underscore
-    - as short as possible to describe the role of the var: sample my $desc = "devmon is cool";  
+3.  Variable name: Best practice
+    - Avoid CamleCase and variation: use underscore
+    - As short as possible to describe the "function" of the var: sample my $desc = "devmon is cool"
+    - but 
     - with or without "s" at the end: 
       - scalar($) and hash(%) without "s"
       - array(@) with an "s"
@@ -55,8 +57,8 @@ Best practice:
        - prop(erty), val(ue), str(ing), num(ber), idx(index), but use it as postfix {variable}_XXX
        - i, j, k, x, y, z
      - Do not use
-       - list
-       - set 
+       - list, set, value, equals, data, var, 
+              
      - Quantity:
        - Linear Structure: Array, hash, list ->{variable}_len
        - Non-Linear Structure: Tree set: -> {variable}_cnt
