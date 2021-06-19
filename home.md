@@ -67,5 +67,5 @@ Best practice:
        - Non-Linear Structure: Tree set: -> {variable}_count, ?
      - Prefix
        - format: as_number, as_string, 
-       - bollean: is_number
+       - bollean: is_number, non_repeater
 
