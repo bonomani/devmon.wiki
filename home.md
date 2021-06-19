@@ -60,8 +60,11 @@ Best practice:
        - list, set, value, equals, data, var, 
               
      - Quantity:
+       - {variable}_count
+         - Array: {variable}s_count
+         - Hash:  {variable}_count
        - Linear Structure: Array, hash, list ->{variable}_count
-       - Non-Linear Structure: Tree set: -> {variable}_count
+       - Non-Linear Structure: Tree set: -> {variable}_count, ?
      - Prefix
        - format: as_number, as_string, 
        - bollean: is_number
