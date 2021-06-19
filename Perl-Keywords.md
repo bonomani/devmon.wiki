@@ -16,7 +16,7 @@
 }
 ```
 
-### Same data in row
+### Same data in column
 
 
 | Functions        |  Syntax     | Variables                     | File handles | Misc                         |
