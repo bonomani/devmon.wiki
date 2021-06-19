@@ -34,7 +34,7 @@ Best practice:
     - no tabs
 
 3.  Variable name: Best practice
-    - Avoid CamleCase and variation: use underscore
+    - Avoid CamelCase and variation: use underscore
     - As short as possible to describe the "function" of the var: sample my $desc = "devmon is cool"
     - but 
     - with or without "s" at the end: 
