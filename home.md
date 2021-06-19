@@ -45,7 +45,7 @@ Best practice:
       - set (adjust or collection)
       - left (direction or what remains)
       - right (direction, correct or entitlement)
-      - no (negative or number)
+      - no (negative:non or number)
       - record (verb or noun)
       - second (time or position)
       - close (nearby or shut)
@@ -67,5 +67,5 @@ Best practice:
        - Non-Linear Structure: Tree set: -> {variable}_count, ?
      - Prefix
        - format: as_number, as_string, 
-       - bollean: is_number, non_repeater
+       - bollean: is_number, _repeater
 
