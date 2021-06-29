@@ -31,7 +31,7 @@ Best practice:
      - [Perl References](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlre)
      - [Perl Arrow Notation](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlarrow)
      - [Perl Context](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlcontext)
-     - [Perl Other](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlothe)
+     - [Perl Other](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlother)
 2.  Indentation: 
     - 3 chars
     - no tabs
