@@ -27,7 +27,7 @@ Best practice:
    - use strict;
    - use warning;
    - use utf8; 
-   - ?
+   - [perlre](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlre)
 
 2.  Indentation: 
     - 3 chars
