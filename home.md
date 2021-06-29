@@ -27,8 +27,11 @@ Best practice:
    - use strict;
    - use warning;
    - use utf8; 
-   - [Tutorial Perl Reference - Perl Re](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlre)
-
+   - [Tutorial Perl Short Tutoral]
+     - [Perl References](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlre)
+     - [Perl Arrow Notation](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlarrow)
+     - [Perl Context](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlcontext)
+     - [Perl Other](https://wiki.ubiqui2s.com/doku.php?id=fr:tricks:perlothe)
 2.  Indentation: 
     - 3 chars
     - no tabs
